@@ -1,0 +1,47 @@
+@use "./variables" as *;
+
+// Базовые стили + уведомления о результате
+body {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background: $page-background;
+  color: $text-primary;
+  font-family: system-ui, sans-serif;
+}
+
+.loading {
+  font-style: italic;
+  color: $text-muted;
+}
+
+.error,
+.duplicate-warning,
+.success,
+.success-message {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.error {
+  border-left: 4px solid $error-color;
+  background: $error-background;
+  color: $error-color;
+}
+
+.duplicate-warning {
+  border-left: 4px solid $warning-border;
+  background: $warning-background;
+  color: $dark-accent;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.success-message {
+  margin-top: 20px;
+  border-left: 4px solid $success-color;
+  background: $success-background;
+  color: $success-color;
+}

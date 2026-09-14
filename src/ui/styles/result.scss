@@ -1,0 +1,115 @@
+@use "./variables" as *;
+
+// Вывод и кнопки copy/json
+.error-report {
+  margin-top: 20px;
+
+  .file-name {
+    margin-bottom: 10px;
+    color: $text-primary;
+  }
+}
+
+.status-and-copy-row {
+  .result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+
+  .copy-btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid $border-color;
+    background: $button-background;
+    color: $button-text;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+
+    &.copied {
+      border-color: $copied-border;
+      background: $success-background;
+      color: $copied-text;
+    }
+  }
+
+  .status-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .status-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    background: $status-background;
+    color: $dark-accent;
+    font-size: 14px;
+    font-weight: 600;
+  }
+}
+
+.success-message {
+  .status-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .status-badge {
+    color: inherit;
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    font-size: inherit;
+    font-weight: inherit;
+  }
+}
+
+.error-group {
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid $group-border;
+  background: $group-background;
+
+  > strong {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: $group-title;
+  }
+
+  .error-items {
+    margin-left: 20px;
+    margin-top: 5px;
+    color: $text-primary;
+  }
+
+  .error-item {
+    margin-bottom: 6px;
+    line-height: 1.4;
+
+    .item-reason {
+      margin-top: 4px;
+      padding-left: 10px;
+      border-left: 2px solid $reason-border;
+      color: $reason-color;
+      font-style: italic;
+    }
+  }
+}
+
+@media (max-width: 560px) {
+  .status-and-copy-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .result-actions {
+    justify-content: flex-start;
+  }
+}

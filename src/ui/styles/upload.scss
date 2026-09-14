@@ -1,0 +1,79 @@
+@use "./variables" as *;
+
+// Карточка функциональной части
+.card-container {
+  margin: 20px;
+  z-index: 10;
+}
+
+.card {
+  margin-inline: auto;
+  max-width: 800px;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+  &__content {
+    position: relative;
+    z-index: 10;
+    padding: 30px;
+    border-radius: 12px;
+    background: white;
+
+    &__header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 25px;
+    }
+  }
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+  color: $heading-color;
+}
+
+.file-zone {
+  padding: 30px;
+  border-radius: 8px;
+  border: 2px dashed $border-color;
+  background: $drop-zone-background;
+  cursor: pointer;
+  text-align: center;
+  transition: border 0.2s;
+
+  &:hover,
+  &.dragover {
+    border-color: $drop-zone-border-active;
+  }
+
+  &.dragover {
+    background: $drop-zone-active;
+  }
+}
+
+.reset-file-btn {
+  width: 28px;
+  height: 28px;
+  margin-top: 3px;
+  padding: 0;
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  background: $button-background;
+  color: $reset-button-text;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+
+  &:hover {
+    background: $border-color;
+  }
+}
+
+#fileInput {
+  display: none;
+}
+
+#output {
+  margin-top: 20px;
+}

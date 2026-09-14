@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Проверка отчетов РК</title>
+    <link rel="stylesheet" href="/src/ui/styles/main.scss" />
+  </head>
+
+  <body>
+    <div class="card-container">
+      <div class="card">
+        <div class="card__content">
+          <div class="card__content__header">
+            <h1>Проверка отчетов РК</h1>
+            <button
+              class="reset-file-btn"
+              id="resetFileBtn"
+              type="button"
+              aria-label="Сбросить файл"
+              title="Сбросить файл"
+              hidden
+            >
+              ↺
+            </button>
+          </div>
+          <div class="file-zone" id="dropZone">
+            <p>📄 Нажмите сюда или перетащите файл для проверки</p>
+            <input type="file" id="fileInput" />
+          </div>
+          <div id="output"></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/index.ts"></script>
+  </body>
+</html>
